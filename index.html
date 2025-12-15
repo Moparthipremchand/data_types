@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 style="color: #4CAF50; text-align: center; margin: 20px 0;">JS Data Types </h1>
+    <div style="display:flex; justify-content:space-between; width:600px; margin:auto;">
+        <div style="background-color: lightblue; color: white; box-shadow: 5px 5px 10px gray; padding:20px; width:200px; text-align:center;">
+            <h2>non-premetative (im mutable)</h2>
+            <ol>
+                <li>string </li>
+                <ul>
+                    <li>''</li>
+                    <li>""</li>
+                    <li>``</li>
+                </ul>
+
+
+                <li>number</li>
+                <ul>
+                    <li>show numbers only</li>
+                </ul>
+                <li>boolean</li>
+                <ul>
+                    <li>true</li>
+                    <li>false</li>
+                </ul>
+                <li>null</li>
+                <ul>
+                    <li>Represents no value / empty value.</li>
+                </ul>
+                <li>undefined</li>
+                <ul>
+                    <li>Represents a variable declared but not assigned.</li>
+                </ul>
+                <li>bigint</li>
+                <ul>
+                    <li>Represents arbitrarily large integers beyond Number.MAX_SAFE_INTEGER</li>
+                    <li>eg : 10n</li>
+                </ul>
+                <li>symbol</li>
+                <ul>
+                    <li>Represents a unique and immutable identifier.</li>
+                    <li>let sym1 = Symbol('id');</li>
+                </ul>
+            </ol>
+
+        </div>
+
+        <div style="background-color: #ff6347; color: #fff; box-shadow: 0 8px 16px rgba(0,0,0,0.3); padding: 30px; border-radius:10px; width:250px;">
+        <h2>non-premetative (mutable)</h2>
+        <ol>
+            <li>array : []</li>
+            <ul>
+                <li>An ordered collection of values.</li>
+                <li>Syntax: []</li>
+                <ol type=" A">
+            <li>Number array: [1, 2, 3]</li>
+            <li>String array: ['a', 'b', 'c']</li>
+            <li>Mixed array: [1, 'a', true]</li>
+            <li>Nested array (2D, multi-dimensional): [[1,2],[3,4]]</li>
+            </ol>
+            </ul>
+            <li>object : {}</li>
+            <ul>
+                <li>A collection of key-value pairs.</li>
+                <li>Syntax: {}</li>
+                <ol type="" A>
+                    <li>Plain object / literal: {name: 'John', age: 30}</li>
+                    <li>Nested object: {user: {name:'Alice', age:25}}</li>
+                    <li>Date object: new Date()</li>
+                    <li>RegExp object: /ab+c/</li>
+                    <li>Other built-in objects: Map, Set, Error, etc.</li>
+                </ol>
+            </ul>
+            <li>function</li>
+            <ul>
+                <li>A block of reusable code.</li>
+                <li>Syntax: function name() {}</li>
+                <ol type="" A>
+                    <li>Function declaration:</li>
+                    <dl>
+                        <dt>function greet() { console.log('Hello'); }</dt>
+                    </dl>
+                    <li>Function expression:</li>
+                    <dl>
+                        <dt>const greet = function() { console.log('Hi'); };</dt>
+                    </dl>
+                    <li>Arrow function (ES6):</li>
+                    <dl>
+                        <dt>const greet = () => console.log('Hey');</dt>
+                    </dl>
+                    <li>Generator function:</li>
+                    <dl>
+                        <dt>function* gen() { yield 1; yield 2; }</dt>
+                    </dl>
+                    <li>Async function:</li>
+                    <dl>
+                        <dt>async function fetchData() {}</dt>
+                    </dl>
+
+                </ol>
+            </ul>
+            </ol>
+        </div>
+    </div>
+    <!-- wrong approach onclick="alert("you clicked the button")"
+     onclick='alert('you clicked the button')'
+    -->
+
+    <center>
+    <button onclick="alert('you clicked the button')" style="background-color: #4CAF50; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin: 50px;"> click</button>
+    <button onclick='alert("you clicked the button")' style="background-color: #008CBA; color: white; padding: 12px 25px; border: none; border-radius: 8px; box-shadow: 2px 4px 6px rgba(0,0,0,0.3); cursor: pointer; margin: 50px;"> click </button>
+    </center>
+    <script src="script.js"></script>
+</body>
+
+</html>
